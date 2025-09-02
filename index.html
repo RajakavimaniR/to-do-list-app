@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Header / Progress Card -->
+      <div class="progress-card">
+        <div class="progress-left">
+          <h2>Todo App</h2>
+          <p id="status-text">Keep it up!</p>
+          <div class="progress-container">
+            <div id="progress-bar"></div>
+          </div>
+        </div>
+        <div class="progress-circle" id="task-counter">0/0</div>
+      </div>
+
+      <!-- Task Input -->
+      <div class="task-input">
+        <input type="text" id="task-box" placeholder="Write your task" />
+        <button id="add-btn">+</button>
+      </div>
+
+      <!-- Task List -->
+      <ul id="task-list"></ul>
+    </div>
+
+    <!-- Booster Popup -->
+    <div id="booster">🎉 Great job! You completed all tasks! 🎉</div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
